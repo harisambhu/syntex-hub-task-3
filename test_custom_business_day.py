@@ -10,7 +10,7 @@ from datetime import (
 import numpy as np
 import pytest
 
-from pandas._libs.tslibs.offsets import CDay
+from pandas._libs.tslibs.off sets import CDay
 
 from pandas import (
     _testing as tm,
