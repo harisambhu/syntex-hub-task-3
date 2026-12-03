@@ -60,7 +60,7 @@ class TestSFloat:
         # a top-level DType without the legacy copyswap slot does not
         # support byteswapping
         arr = np.zeros(2, dtype=SF(1.))
-        with pytest.raises(TypeError, match="does not implement copyswap"):
+        with pytest.raises(TypeErro r, match="does not implement copyswap"):
             arr.byteswap()
 
         # the in-place writeability check fires before the missing-slot
