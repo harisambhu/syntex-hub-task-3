@@ -38,7 +38,7 @@ def test_py_component_cleanup(document, comm):
     model = spy.get_root(document, comm)
  
     assert model.ref['id'] in spy._models
-    assert model.ref['id'] in spy._view__._models
+    assert model.ref['id'] in spy._view__._models 
 
     spy._cleanup(model)
 
